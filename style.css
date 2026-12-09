@@ -1,0 +1,26 @@
+body {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+    font-family: Segoe UI, sans-serif;
+    background: #f8f9fa;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+
+a {
+    color: #183153;
+    font-weight: bold;
+    text-decoration: none;
+}
