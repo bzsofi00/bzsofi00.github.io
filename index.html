@@ -1,43 +1,305 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zsófia | Data Analytics Portfolio</title>
+
+    <title>Zsófia Barna | Data Analytics Portfolio</title>
+
+    <meta name="description"
+          content="Data analytics portfolio showcasing projects in business intelligence, machine learning, Python and Power BI.">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+<nav class="navbar">
+    <a href="#" class="logo">ZB.</a>
+
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+
 <header class="hero">
-    <h1>Zsófia</h1>
-    <p>Data Analyst Portfolio</p>
-    <p>Power BI • SQL • Python • Excel</p>
-</header>
+    <p class="eyebrow">DATA ANALYTICS PORTFOLIO</p>
 
-<section>
-    <h2>Projects</h2>
+    <h1>Hi, I'm Zsófia.</h1>
 
-    <div class="project-card">
-        <h3>Atlas Labs People Analytics</h3>
-    
-        <p class="tech-stack">
-            Power BI • DAX • Power Query • Data Modeling
-        </p>
-    
-        <p>
-            Built an end-to-end HR analytics dashboard
-            leveraging DAX, Power Query, and dimensional
-            modeling to analyze workforce demographics,
-            employee performance, and the drivers of
-            employee churn.
-        </p>
-    
-        <a href="https://bzsofi00.github.io/atlas-labs-people-analytics/">
-            View Project →
+    <h2>
+        Turning data into meaningful
+        business insights.
+    </h2>
+
+    <p class="hero-description">
+        MSc Business Administration and Data Science graduate
+        from Copenhagen Business School, interested in business
+        intelligence, data analytics and machine learning.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#projects" class="button primary">
+            Explore Projects
+        </a>
+
+        <a href="https://github.com/bzsofi00"
+           class="button secondary"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub →
+        </a>
+
+        <a href="https://www.linkedin.com/in/zs%C3%B3fiabarna/"
+           class="button secondary"
+           target="_blank"
+           rel="noopener noreferrer">
+            LinkedIn →
         </a>
     </div>
+</header>
 
+
+<section id="about">
+    <p class="eyebrow">ABOUT ME</p>
+
+    <h2>Business understanding meets data.</h2>
+
+    <p>
+        My background combines business administration,
+        data science and hands-on experience in commercial
+        analytics and business development.
+
+        I enjoy working with data to identify patterns,
+        understand business challenges and translate
+        analytical findings into actionable insights.
+    </p>
 </section>
+
+
+<section id="projects">
+    <p class="eyebrow">SELECTED WORK</p>
+
+    <h2>Projects</h2>
+
+    <p>
+        A selection of academic and personal projects
+        exploring business intelligence, predictive
+        analytics and machine learning.
+    </p>
+
+
+    <div class="project-grid">
+
+        <!-- PROJECT 1: ATLAS LABS -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+                <img src="images/atlas-labs.png"
+                     alt="Atlas Labs People Analytics dashboard">
+            </div>
+
+            <div class="project-content">
+
+                <p class="project-category">
+                    BUSINESS INTELLIGENCE
+                </p>
+
+                <h3>Atlas Labs – People Analytics</h3>
+
+                <p class="tech-stack">
+                    Power BI · DAX · Power Query · Data Modeling
+                </p>
+
+                <p>
+                    Developed an interactive HR analytics
+                    dashboard to explore workforce demographics,
+                    employee performance and attrition patterns.
+                    Applied dimensional modeling, DAX measures
+                    and Power Query transformations.
+                </p>
+
+                <a href="https://bzsofi00.github.io/atlas-labs-people-analytics/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project →
+                </a>
+
+            </div>
+        </article>
+
+
+        <!-- PROJECT 2: CROWDFUNDING -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+                <img src="images/crowdfunding.png"
+                     alt="Crowdfunding prediction project">
+            </div>
+
+            <div class="project-content">
+
+                <p class="project-category">
+                    MACHINE LEARNING · MASTER'S THESIS
+                </p>
+
+                <h3>Crowdfunding Success Prediction</h3>
+
+                <p class="tech-stack">
+                    Python · Machine Learning · NLP · LLMs
+                </p>
+
+                <p>
+                    Investigated the prediction of Kickstarter
+                    campaign success using pre-launch campaign
+                    metadata, text and images. Compared traditional
+                    machine learning, deep learning and multimodal
+                    approaches.
+                </p>
+
+                <a href="https://github.com/bzsofi00/CrowdfundingSuccessPrediction"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View on GitHub →
+                </a>
+
+            </div>
+        </article>
+
+
+        <!-- PROJECT 3: DATABEl -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+                <img src="images/databel.png"
+                     alt="Databel customer churn dashboard">
+            </div>
+
+            <div class="project-content">
+
+                <p class="project-category">
+                    BUSINESS INTELLIGENCE
+                </p>
+
+                <h3>Databel – Customer Churn Analysis</h3>
+
+                <p class="tech-stack">
+                    Power BI · DAX · Power Query
+                </p>
+
+                <p>
+                    Explored customer churn patterns across
+                    demographics, subscription characteristics
+                    and international calling behavior through
+                    interactive Power BI visualizations.
+                </p>
+
+            </div>
+        </article>
+
+
+        <!-- PROJECT 4: WASTE CLASSIFICATION -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+                <img src="images/waste-classification.png"
+                     alt="Automated waste classification project">
+            </div>
+
+            <div class="project-content">
+
+                <p class="project-category">
+                    COMPUTER VISION · UNIVERSITY PROJECT
+                </p>
+
+                <h3>Automated Waste Classification</h3>
+
+                <p class="tech-stack">
+                    Python · CNN · SVM · Deep Learning
+                </p>
+
+                <p>
+                    Developed and compared machine learning
+                    and deep learning models for image-based
+                    waste classification across 30 categories.
+                </p>
+
+                <a href="https://github.com/bzsofi00/automated-waste-classification-ML-final-project"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View on GitHub →
+                </a>
+
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<section id="skills">
+    <p class="eyebrow">TECHNICAL TOOLKIT</p>
+
+    <h2>Skills & Technologies</h2>
+
+    <div class="skills-list">
+        <span>Power BI</span>
+        <span>SQL</span>
+        <span>Python</span>
+        <span>R</span>
+        <span>DAX</span>
+        <span>Power Query</span>
+        <span>Excel</span>
+        <span>Tableau</span>
+        <span>Machine Learning</span>
+        <span>NLP</span>
+        <span>Deep Learning</span>
+        <span>LLMs</span>
+    </div>
+</section>
+
+
+<section id="contact">
+    <p class="eyebrow">GET IN TOUCH</p>
+
+    <h2>Let's connect.</h2>
+
+    <p>
+        Interested in data analytics, business intelligence
+        and opportunities to turn data into business value.
+    </p>
+
+    <div class="contact-links">
+
+        <a href="https://github.com/bzsofi00"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub →
+        </a>
+
+        <a href="https://www.linkedin.com/in/zs%C3%B3fiabarna/"
+           target="_blank"
+           rel="noopener noreferrer">
+            LinkedIn →
+        </a>
+
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 Zsófia Barna · Data Analytics Portfolio</p>
+</footer>
+
 
 </body>
 </html>
